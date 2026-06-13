@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>바이브코딩 (Vibe Coding) - 새로운 SW 창조 패러다임</title>
+  <meta name="description" content="자연어로 대화하며 아이디어를 소프트웨어로 즉시 실현하는 바이브코딩(Vibe Coding)의 핵심 개념과 철학을 만나보세요.">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="바이브코딩 (Vibe Coding) - 새로운 SW 창조 패러다임">
+  <meta property="og:description" content="코딩 지식이 없어도, 디테일한 설계가 없어도 느낌(Vibe)만으로 고품질 소프트웨어를 만듭니다.">
+  <meta property="og:type" content="website">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Ambient Backgrounds -->
+  <div class="bg-glow-1"></div>
+  <div class="bg-glow-2"></div>
+
+  <!-- Header -->
+  <header>
+    <a href="#" class="logo">⚡ VIBE<span>CODING</span></a>
+    <nav>
+      <ul>
+        <li><a href="#about">바이브코딩이란?</a></li>
+        <li><a href="#playground">플레이그라운드</a></li>
+        <li><a href="#philosophy">가이드 & 철학</a></li>
+      </ul>
+    </nav>
+    <button class="btn-header" onclick="location.href='#playground'">체험해보기</button>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero reveal">
+      <div class="hero-tag">THE FUTURE OF SOFTWARE DEVELOPMENT</div>
+      <h1>느낌으로 창조하는 코딩,<br><span class="highlight">바이브코딩 (Vibe Coding)</span></h1>
+      <p>복잡한 구문과 인프라 설정은 AI에게 맡기세요. 오직 비전과 아이디어, 그리고 당신만의 고유한 느낌(Vibe)만으로 동작하는 고품질 웹/앱 서비스를 빌드합니다.</p>
+      <div class="hero-btns">
+        <a href="#playground" class="btn-primary" style="text-decoration:none;">Vibe 해보기</a>
+        <a href="#about" class="btn-secondary" style="text-decoration:none;">더 알아보기</a>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="about" class="features reveal">
+      <div class="section-title">
+        <h2>왜 바이브코딩인가?</h2>
+        <p>전통적인 프로그래밍 방식을 뛰어넘는 3가지 강점</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon icon-purple">💬</div>
+          <h3>자연어 대화형 인터페이스</h3>
+          <p>구현하고 싶은 기능을 한글 혹은 영어로 자연스럽게 설명하면 됩니다. 복잡한 코딩 규칙이나 문법 오류에 갇히지 마세요.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon icon-teal">⚡</div>
+          <h3>초고속 프로토타이핑</h3>
+          <p>단 몇 초 만에 아이디어가 작동하는 프로토타입으로 탄생합니다. 눈으로 보고 손으로 누르며 완성도를 높이세요.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon icon-indigo">🔄</div>
+          <h3>지속적인 피드백 루프</h3>
+          <p>수정 사항이 있다면 언제든지 느낌을 다시 속삭이세요. 코드 전체를 손대지 않고도 유연하고 빠른 업데이트가 가능합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Playground Section -->
+    <section id="playground" class="playground reveal">
+      <div class="section-title">
+        <h2>바이브 콘솔 시뮬레이터</h2>
+        <p>요청에 따라 실시간으로 동작하는 바이브 코딩 프로세스를 시뮬레이션해보세요.</p>
+      </div>
+
+      <div class="playground-container">
+        <!-- Input & Editor Console -->
+        <div class="console-panel">
+          <div class="vibe-input-wrapper">
+            <div class="vibe-input-header">
+              <span>Vibe Prompt</span>
+              <div class="status-dot"></div>
+            </div>
+            <div class="vibe-input-box">
+              <span class="vibe-prompt-symbol">&gt;</span>
+              <input type="text" id="playground-input-field" readonly style="background:transparent; border:none; color:var(--text-primary); font-size:1rem; width:100%; font-family:inherit; outline:none;" placeholder="프롬프트 대기 중...">
+            </div>
+            <div class="vibe-presets">
+              <button class="preset-btn active" data-preset="todo">투두 리스트 앱</button>
+              <button class="preset-btn" data-preset="timer">그라데이션 타이머</button>
+              <button class="preset-btn" data-preset="weather">유리질감 날씨</button>
+            </div>
+          </div>
+
+          <div class="editor-window">
+            <div class="editor-header">
+              <div class="window-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="editor-tab">generated-code.html</span>
+            </div>
+            <div class="editor-content" id="editor-code"></div>
+          </div>
+        </div>
+
+        <!-- Preview Screen -->
+        <div class="preview-panel">
+          <div class="preview-window">
+            <div class="preview-header">
+              <div class="window-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="preview-address-bar">http://localhost:3000/my-vibe-app</div>
+            </div>
+            <div class="preview-body" id="preview-body">
+              <!-- Rendered Mock Screen -->
+            </div>
+            
+            <!-- Loader Overlay -->
+            <div class="loader-overlay" id="playground-loader">
+              <div class="spinner"></div>
+              <div class="generation-text" id="generation-status">코드 생성 중...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guideline Section -->
+    <section id="philosophy" class="guidelines reveal">
+      <div class="section-title">
+        <h2>성공적인 바이브코딩을 위한 가이드</h2>
+        <p>AI와 최고의 시너지를 내는 전략적인 파트너십</p>
+      </div>
+      <div class="guideline-cards">
+        <div class="guide-card">
+          <div class="guide-num">01</div>
+          <h3>명확한 비전 설정</h3>
+          <p>만들고 싶은 결과물의 용도, 핵심 타겟, 제공할 고유 가치를 명확히 하여 방향성을 잡습니다.</p>
+        </div>
+        <div class="guide-card">
+          <div class="guide-num">02</div>
+          <h3>모듈식 단계적 수정</h3>
+          <p>한 번에 거대한 시스템을 요구하기보다, 작고 명확한 단위로 기능을 점진적으로 덧붙이며 완성해 나갑니다.</p>
+        </div>
+        <div class="guide-card">
+          <div class="guide-num">03</div>
+          <h3>오류 발생 시 대화 지속</h3>
+          <p>버그가 생기면 낙담하지 마세요. 에러 로그를 그대로 붙여넣거나 원하는 수정 방향을 다시 이야기하면 AI가 알아서 고칩니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta reveal">
+      <h2>지금 바로 당신의 바이브를 코드화하세요</h2>
+      <p>생각의 속도로 소프트웨어를 만들 수 있습니다. 지금 플레이그라운드에서 느낌을 골라 바이브코딩의 진가를 느껴보세요.</p>
+      <button class="btn-primary" onclick="location.href='#playground'">플레이그라운드로 이동</button>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 VIBE CODING Inc. All rights reserved.</p>
+    <p>Empowered by Antigravity AI Partner</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
